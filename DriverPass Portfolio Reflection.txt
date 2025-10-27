@@ -1,0 +1,16 @@
+DriverPass Portfolio Submission
+
+Project Summary
+The DriverPass project was created for a client named DriverPass, represented by Liam and Ian. The goal was to design a secure online system for students to take practice driving exams, schedule lessons, and track progress. The system also helps staff manage appointments, accounts, and reports. It works through any modern web browser, making it easy for everyone to use.
+
+What I Did Well
+I did well in organizing the client’s needs and turning them into clear system requirements. The documents show how each part of the system supports users and keeps their data safe. I also kept the writing clear and professional so both technical and nontechnical users could understand it.
+
+What I Would Revise
+If I could revise something, I would improve the UML diagrams to show more detail about how data moves through the system. I would also add some interface sketches to make the design easier to visualize.
+
+Understanding User Needs
+I focused on what each user role needed — students, instructors, and administrators. I made sure the system supported their main tasks like scheduling, testing, and managing accounts. It’s important to consider user needs so the final system is useful and easy to understand.
+
+Design Approach
+I started by gathering requirements, then used diagrams to plan how the system works. In the future, I’ll keep using simple diagrams and user feedback to improve designs. I’ll also keep using tools like Lucidchart and GitHub to stay organized and make teamwork easier.
